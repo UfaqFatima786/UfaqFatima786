@@ -5,7 +5,7 @@
 </p>
 
 <h3 align="center">
-  💻 Frontend Web Developer | 🌍 Geography Graduate 
+  💻 Frontend Web Developer | Backend Developer | 🌍 Geography Graduate 
 </h3>
 
 <p align="center">
