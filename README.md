@@ -1,8 +1,9 @@
 
-<!-- PROFILE BANNER -->
+
 <p align="center">
-  <img src="BANNER.PNG.png" width="100%" alt="Syeda Ufaq Fatima Banner"/>
+  <img src="./banner.png.png" width="100%" alt="UfaqFatima - Full Stack Developer"/>
 </p>
+
 
 <h3 align="center">
   💻 Frontend Web Developer | Backend Developer | Full Stack Developer | 🌍 Geography Graduate 
