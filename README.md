@@ -4,202 +4,146 @@
   <img src="./banner.png.png" width="100%" alt="UfaqFatima - Full Stack Developer"/>
 </p>
 
+# 👋 Hey, I'm UfaqFatima!
 
-<h3 align="center">
-  💻 Frontend Web Developer | Backend Developer | Full Stack Developer | 🌍 Geography Graduate 
-</h3>
+### 💻 Frontend Developer | Full-Stack Developer in Progress | 🌍 Geography Graduate | 🇵🇰 Pakistan
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=UfaqFatima786&label=PROFILE%20VIEWS&color=blueviolet&style=for-the-badge" alt="Profile Views"/>
-  <img src="https://img.shields.io/github/followers/UfaqFatima786?label=Followers&style=for-the-badge&color=blue&logo=github" alt="Followers"/>
-</p>
+I’m a passionate Web Developer who loves transforming creative ideas into modern, responsive, and interactive digital experiences.
 
-<p align="center">
-  <a href="https://github.com/UfaqFatima786">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-  <a href="mailto:u.capricorn19@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-</p>
+My journey combines **Geography, Technology, and Web Development**. I enjoy building user-friendly interfaces, developing full-stack applications, exploring modern web technologies, and continuously learning new tools.
 
----
+Currently, I'm focusing on strengthening my skills in **React.js, Next.js, Backend Development, and modern web technologies.**
 
-## ✨ About Me
-
-I'm a passionate **Frontend Web Developer** who enjoys transforming ideas into modern, responsive, and interactive web experiences.
-
-With a background in Geography and a growing passion for technology, I love combining creativity, problem-solving, and development to build meaningful digital solutions.
-
-- 💻 Building responsive and user-friendly websites.
-- ⚡ Working with JavaScript, APIs, and modern frontend tools.
-- 🗄️ Exploring Supabase, Authentication, and CRUD operations.
-- ⚛️ Currently improving my React.js skills.
-- 🐍 Exploring Python and programming concepts.
-- 🌍 Interested in GIS, mapping, and technology.
+- 💻 Building responsive and interactive web applications.
+- ⚛️ Exploring React.js and Next.js.
+- 🎨 Passionate about UI design, animations, and user experience.
+- 🔥 Working with Node.js, Express.js, and MongoDB.
+- 🗄️ Building applications with Supabase and database integration.
+- 🌍 Geography Graduate with an interest in GIS and digital mapping.
+- 🤖 Interested in AI-powered web experiences.
+- 💜 Women in Tech Enthusiast.
 
 ---
 
-## 🛠️ Tech Stack & Tools
+## 🛠️ Tech Stack & Skills
 
-### Frontend Development
+### 🎨 Frontend Development
 
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,react,tailwind" />
-</p>
+\<p>
+\<img src="[https://skillicons.dev/icons?i=html,css,js,bootstrap,tailwind,react,nextjs,gsap](https://skillicons.dev/icons?i=html,css,js,bootstrap,tailwind,react,nextjs,gsap)" />
+\</p>
 
-### Backend & Database
-
-<p>
-  <img src="https://skillicons.dev/icons?i=supabase,firebase" />
-</p>
-
-### Programming & Tools
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python,java,git,github,vscode,figma,vercel,netlify" />
-</p>
-
-### Other Skills
-
-- Responsive Web Design
-- API Integration & Axios
-- DOM Manipulation
+- HTML5 & CSS3
+- JavaScript (ES6+)
+- Bootstrap
+- Tailwind CSS
+- React.js
+- Next.js
 - GSAP Animations
+- Responsive Web Design
+- DOM Manipulation
+- API Integration
 - UI/UX Fundamentals
-- GIS Mapping & ArcGIS
-- Canva & Microsoft Office
+
+### ⚙️ Backend Development
+
+\<p> \<img src="[https://skillicons.dev/icons?i=nodejs,express,mongodb,supabase](https://skillicons.dev/icons?i=nodejs,express,mongodb,supabase)" /> \</p>
+
+- Node.js
+- Express.js
+- MongoDB
+- Supabase
+- REST APIs
+- JWT Authentication
+- bcrypt Password Hashing
+- CRUD Operations
+- ImageKit Integration
+
+### 🧰 Tools & Platforms
+
+\<p> \<img src="[https://skillicons.dev/icons?i=git,github,vscode,vercel,netlify,postman](https://skillicons.dev/icons?i=git,github,vscode,vercel,netlify,postman)" /> \</p>
+
+- Git & GitHub
+- VS Code
+- Postman
+- Vercel
+- Netlify
+- Firebase
+
+### 🌍 Additional Skills
+
+- Python
+- GIS & Digital Mapping
+- ArcGIS 10.8 / 10.9
+- Geography & Spatial Analysis
+- Canva
+- Microsoft Office
 
 ---
 
 ## 🚀 Featured Projects
 
-<table>
-<tr>
-<td width="50%">
-<h3 align="center">🏫 CampusConnect</h3>
-<p align="center">A student community platform with posts, polls, events, study partners, notifications and an admin dashboard.</p>
-<p align="center">
-<b>HTML | CSS | JavaScript | Supabase</b>
-</p>
-<p align="center">
-<a href="https://github.com/UfaqFatima786/Campus-Connect-">Repository</a> ·
-<a href="https://ufaqfatima786.github.io/Campus-Connect/">Live Demo</a>
-</p>
-</td>
-<td width="50%">
-<h3 align="center">⚡ QuickServe</h3>
-<p align="center">A service marketplace connecting customers with service providers, featuring authentication and service booking workflows.</p>
-<p align="center">
-<b>HTML | CSS | JavaScript | Supabase</b>
-</p>
-<p align="center">
-<a href="https://github.com/UfaqFatima786/Quick-Serve">Repository</a> ·
-<a href="https://quick-serve-hackathon.netlify.app/">Live Demo</a>
-</p>
-</td>
-</tr>
-<tr>
-<td width="50%">
-<h3 align="center">👗 Little Princess</h3>
-<p align="center">A modern girls' frock e-commerce store with product details, shopping cart and wishlist functionality.</p>
-<p align="center">
-<b>React | JavaScript | CSS</b>
-</p>
-<p align="center">
-<a href="https://github.com/UfaqFatima786/React-Frok-E-Commerce">Repository</a>
-</p>
-</td>
-<td width="50%">
-<h3 align="center">🖼️ Soft Gallery</h3>
-<p align="center">A React-based image gallery project focused on reusable components and a clean user interface.</p>
-<p align="center">
-<b>React | JavaScript | CSS</b>
-</p>
-<p align="center">
-<a href="https://github.com/UfaqFatima786/Soft-Gallery">Repository</a>
-</p>
-</td>
-</tr>
-</table>
+Here are some projects I've developed while learning, experimenting, and working on real-world development tasks.
 
-<p align="center">
-  <a href="https://github.com/UfaqFatima786?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore%20All%20Projects-8A2BE2?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-</p>
+| Project                 | Description                                    | Technologies                     |
+| ----------------------- | ---------------------------------------------- | -------------------------------- |
+| 🍲 Zaiqa                | Pakistani food recipes website                 | React, JavaScript, GSAP          |
+| 📦 Inventory Management | Inventory and warehouse management application | React, Node.js, Express, MongoDB |
+| 🎓 CampusConnect        | Student-focused community platform             | HTML, CSS, JavaScript, Supabase  |
+| 🛍️ Little Princess     | Girls' fashion e-commerce website              | React, Supabase                  |
+| ☕ Coffee Bhaap          | Coffee shop website                            | HTML, CSS, JavaScript, GSAP      |
+| 🧁 Velvet Scoop         | Creative ice cream boutique website            | HTML, CSS, JavaScript, GSAP      |
 
 ---
 
-## 💼 Internship Experience
+## 💼 Learning & Professional Journey
 
-- CodeAlpha
-- SyntecxHub
-- Codveda Technologies
-- CrixSoft
-- Decode Labs
-- HexSoftwares
-- Auspify Technologies
+- Frontend Development Internships
+- Practical JavaScript Projects
+- React.js Development
+- Full-Stack Application Development
+- AI FemHack Hackathon Participant
+- 25 Days of December Web Development Challenge
 
-Worked on practical frontend development tasks, responsive websites, JavaScript applications, APIs, forms, and interactive interfaces.
-
----
-
-## 🏆 Achievements & Activities
-
-- 🤖 AI FemHack Hackathon Participant – 2026
-- 💻 Multiple frontend development internship projects
-- 🚀 Building and deploying personal web development projects
-- 💜 Interested in empowering women in technology
+I believe consistent practice, building real projects, and learning from feedback are the best ways to grow as a developer.
 
 ---
 
-## 📚 Currently Learning
+## 🌱 Currently Exploring
 
-- React.js & Component-Based Development
-- Advanced JavaScript
-- API Integration
-- Backend Development
+- Advanced React.js
+- Next.js
+- Full-Stack Development
+- REST API Development
+- MongoDB & Database Design
+- Authentication & Authorization
 - Modern UI/UX
-- Node.js
-- Express.js
-- MongoDB Database
+- AI Integration in Web Applications
 
 ---
 
-## 📊 GitHub Analytics
+## 📊 GitHub Statistics
 
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=UfaqFatima786&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Stats"/>
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=UfaqFatima786&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages"/>
-</p>
+\<p align="center">
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=UfaqFatima786&show_icons=true&theme=radical&hide_border=true](https://github-readme-stats.vercel.app/api?username=UfaqFatima786\&show_icons=true\&theme=radical\&hide_border=true)" height="165" />
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=UfaqFatima786&layout=compact&theme=radical&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=UfaqFatima786\&layout=compact\&theme=radical\&hide_border=true)" height="165" />
+\</p>
 
----
-
-## 🔥 Contribution Streak
-
-<p align="center">
-  <img width="70%" src="https://streak-stats.demolab.com?user=UfaqFatima786&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
-</p>
+\<p align="center">
+&#x20; \<img src="[https://streak-stats.demolab.com?user=UfaqFatima786&theme=radical&hide_border=true](https://streak-stats.demolab.com?user=UfaqFatima786\&theme=radical\&hide_border=true)" />
+\</p>
 
 ---
 
-## 📈 Contribution Activity
+## 🤝 Let's Connect!
 
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=UfaqFatima786&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Activity"/>
-</p>
+\<p align="left"> \<a href="[https://github.com/UfaqFatima786](https://github.com/UfaqFatima786)"> \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" /> \</a> \<a href="[https://www.linkedin.com/in/syeda-ufaq-fatima-237062385/](https://www.linkedin.com/in/syeda-ufaq-fatima-237062385/)"> \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" /> \</a> \</p>
 
 ---
 
-<h3 align="center">💜 Let's Connect & Build Something Amazing!</h3>
+### 💜 Thanks for Visiting!
 
-<p align="center">
-  <i>"Turning ideas into interactive digital experiences, one project at a time."</i>
-</p>
+*Building, learning, experimenting, and growing one project at a time.*
 
-<p align="center">
-  ⭐ Thanks for visiting my GitHub profile!
-</p>
-``
+⭐ If you find my projects interesting, feel free to explore my repositories and connect with me!
 
