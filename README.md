@@ -5,8 +5,6 @@
 </p>
 
 
-# 👩🏻‍💻 UfaqFatima
-
 <h3 align="center">Frontend Developer | Backend Developer | Full-Stack Developer</h3>
 <h3 align="center">🌍 Geography Graduate · 🇵🇰 Pakistan</h3>
 
